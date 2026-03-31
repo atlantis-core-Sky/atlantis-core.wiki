@@ -1,8 +1,3 @@
----
-
-## 📚 **Page 3: Usage-Guide**
-
-```markdown
 # Usage Guide
 
 ## Starting Atlantis
