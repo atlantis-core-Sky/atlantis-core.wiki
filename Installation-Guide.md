@@ -1,5 +1,3 @@
-📚 PÁGINA 2: Installation-Guide
-markdown
 # Installation Guide
 
 ## Prerequisites
