@@ -1,4 +1,4 @@
-## 📚 **PÁGINA 4: Advanced-Configuration**
+## 📚 **Page 4: Advanced-Configuration**
 
 ```markdown
 # Advanced Configuration
