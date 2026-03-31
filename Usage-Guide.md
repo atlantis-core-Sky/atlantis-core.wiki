@@ -1,6 +1,6 @@
 ---
 
-## 📚 **PÁGINA 3: Usage-Guide**
+## 📚 **Page 3: Usage-Guide**
 
 ```markdown
 # Usage Guide
