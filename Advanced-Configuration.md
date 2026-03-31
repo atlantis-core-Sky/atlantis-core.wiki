@@ -1,6 +1,4 @@
-## 📚 **Page 4: Advanced-Configuration**
 
-```markdown
 # Advanced Configuration
 
 ## Changing the API Token
