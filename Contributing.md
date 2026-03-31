@@ -1,8 +1,4 @@
----
 
-## 📚 **Page 6: Contributing**
-
-```markdown
 # Contributing to Atlantis-NEXUS
 
 We welcome contributions! Whether it's reporting bugs, suggesting features, or submitting code, your help is appreciated.
