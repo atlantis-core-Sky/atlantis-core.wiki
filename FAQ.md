@@ -1,8 +1,4 @@
----
 
-## 📚 **Page 5: FAQ**
-
-```markdown
 # Frequently Asked Questions (FAQ)
 
 ## General
